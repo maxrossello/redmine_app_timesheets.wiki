@@ -8,7 +8,19 @@ plugin first, then follow the standard Redmine procedure for this plugin, includ
     git clone https://github.com/maxrossello/redmine_app_timesheets.git plugins/redmine_app_timesheets
     RAILS_ENV=production rake redmine:plugins:migrate
 
-# General configuration
+# Configuration
+
+## Preparation
+
+You can work with timelogs assigned to issues in ordinary projects, assigning Orders and Order Activities on a separate domain, and/or with global Orders/Order Activities.
+
+Assigning an Order/Order Activity to a timelog spent over an issue does not impact the timelog's Version and Activity set for project management purposes.
+
+You can mark Target Versions in your projects through a special custom field in order to use them as Orders in the timesheets.
+
+Since 1.3 you don't need to assign role permissions into the backing project except for spent time reports.
+
+## Configuration steps
 
 Create a backing project. Go to the plugin settings and reference it. The backing project is an administrative-only one, and will not be visible to users.
 
@@ -29,7 +41,7 @@ for working with timelogs on global Orders within the Timesheets app.
 
 WARNING: if you migrate from version 1.2 or below you will have to redefine any view/edit permissions over Orders that you may have assigned through roles into the backing project.
 
-# Allowing users to edit or view other user's timesheets
+## Allowing users to edit or view other user's timesheets
 
 For local Orders, visibility settings are those defined in the sourcing project, while for global
 Orders they are defined into the Order configuration interface.
