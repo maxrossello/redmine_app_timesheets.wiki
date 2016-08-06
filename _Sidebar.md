@@ -1,4 +1,4 @@
-[[Rationale|Home]]
+[[Overview|Home]]
 
 [[Installation and configuration]]
 
