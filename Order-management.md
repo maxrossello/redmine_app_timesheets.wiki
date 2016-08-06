@@ -1,4 +1,4 @@
-Both global and local Orders can be enabled or disabled via the Order administrative interface. Global Orders can be further configured.
+Both global and local Orders can be enabled or disabled via the Order administrative interface. Global Orders can be further configured to assign order activities and permissions.
 
 Global Orders can be shared to projects and used with project issues for accounting purposes. They are hidden to unprivileged users.
 
