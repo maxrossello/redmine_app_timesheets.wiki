@@ -12,4 +12,6 @@
 
 [[Readonly reports]]
 
+[[Spent Time Reports]]
+
 [[On field experience from a user]]
