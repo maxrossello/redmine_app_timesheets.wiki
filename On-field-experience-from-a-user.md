@@ -1,4 +1,7 @@
+*This is a kind contribution from a supporting user, reporting his experience on the field. The way he setup the environment may or may not suit your needs, as per his disclaimers. Within emphasized text, I will try to introduce possible alternatives as well. Massimo.*
+
 # So what’s the benefit of using the timesheet plugin?
+
 The first thing to say is that the timesheet does not track attendance at work. You do not enter start, finish and break times.
 
 It’s better to think of the timesheet as a time allocation tool where people can quickly allocate their time to different tasks and see their totals for the day and the week.
@@ -32,6 +35,13 @@ This configuration will be necessary if you have:
 (I should also point out that you can only link a time entry to one code at a time. So you need to carefully think about whether project, product or client is the most important or relevant to your situation. I use all three in multiple code sets because our support teams think predominately about clients or products but our developers and testers think mostly about projects.)
 
 ## Configuration
+
+*The following uses a dedicated project to store orders (codes) using the "Is order" flag. This allows for control of the orders via Redmine roles assigned in the project. This kind of orders are named "local orders", and must be shared to intended projects as described below.
+Another option is to use the Order Management application, where an admin can assign a different set of roles to specific orders (readonly, readwrite, readwrite to other people timesheet, admin). These orders are defined in the backing project that you assign in the plugin configuration page. Access to the Order Management app is defined in the Applications section of the Administration menu.
+These latter orders are named "global orders", and can be used with no need to make them shared explicitly.*
+
+*The choice between local and global orders mainly stands in whether you need the same codes both for development (as regular Redmine versions) and time management. In the first case you will use local orders, in the latter you will use global orders which have the advantage not to pollute your versions lists during development. Massimo.*
+
 Step 1. Create a new Redmine project, for example ‘Project Codes’ with these attributes:
 
 * Not-public
