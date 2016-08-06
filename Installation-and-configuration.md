@@ -12,7 +12,7 @@ plugin first, then follow the standard Redmine procedure for this plugin, includ
 
 Create a backing project. Go to the plugin settings and reference it. The backing project is an administrative-only one, and will not be visible to users.
 
-[Configuration](screenshots/PluginConfig.png)
+![Configuration](https://github.com/maxrossello/redmine_app_timesheets/blob/master/screenshots/PluginConfig.png)
 
 Unflag the entry 'Shared versions visible to non members' if you want to preserve Orders hidden to people not
 allowed to know their existence. Standard Redmine doesn't allow the usage to non project members, but nevertheless discloses the name of the Version in some situations.
