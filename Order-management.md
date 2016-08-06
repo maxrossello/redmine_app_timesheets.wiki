@@ -1,4 +1,8 @@
-Global Orders are managed via the Orders administrative interface.
+Both global and local Orders can be enabled or disabled via the Order administrative interface. Global Orders can be further configured.
+
+Global Orders can be shared to projects and used with project issues for accounting purposes. They are hidden to unprivileged users.
+
+![OrderManagement](https://github.com/maxrossello/redmine_app_timesheets/blob/master/screenshots//AdministrativeView.png)
 
 ## Activity selection
 
