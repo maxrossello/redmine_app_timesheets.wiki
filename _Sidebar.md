@@ -8,4 +8,6 @@
 
 [[New Rows and Existing Entries Available over Issues]]
 
+[[Continued reporting]]
+
 [[On field experience from a user]]
