@@ -40,7 +40,8 @@ This configuration will be necessary if you have:
 Another option is to use the Order Management application, where an admin can assign a different set of roles to specific orders (readonly, readwrite, readwrite to other people timesheet, admin). These orders are defined in the backing project that you assign in the plugin configuration page. Access to the Order Management app is defined in the Applications section of the Administration menu.
 These latter orders are named "global orders", and can be used with no need to make them shared explicitly.*
 
-*The choice between local and global orders mainly stands in whether you need the same codes both for development (as regular Redmine versions) and time management. In the first case you will use local orders, in the latter you will use global orders which have the advantage not to pollute your versions lists during development. Massimo.*
+*The choice between local and global orders mainly stands in whether you need the same codes both for development (as regular Redmine versions) and time management in a general way. Global Orders can be individually shared and used as development versions as well. You can also mix the use of local and global Orders.
+Use local Orders if you want to use all of your codes for development as well, or if you want to let people manage Orders through the well known Redmine versions page and standard Redmine permissions; otherwise use global orders which have the advantage not to pollute your versions lists during development and can be managed through a clearer centralized interface. Massimo.*
 
 Step 1. Create a new Redmine project, for example ‘Project Codes’ with these attributes:
 
