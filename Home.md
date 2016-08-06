@@ -23,9 +23,7 @@ Timelogs can be reported against issues belonging to a Version for project manag
 for accounting purposes (even though Versions can be used as Orders too). The timelog values will be proposed as the easy option
 for accounting into timesheets too.
 
-Order activities are disjoint from project activities too. The enumeration is the same, but the Order admin interface
-allows for a more granular configuration. A timelog can therefore be also reported with different Activities sets for PM and
-accounting purposes.
+Order activities are disjoint from project activities as well. The enumeration is the same, but the Order admin interface allows for a more granular configuration. A timelog can therefore be also reported with different Activities sets for PM and accounting purposes.
 
 Redmine's spent time statistics can split for Orders and Order Activities as well, orthogonally to Versions and Activities.
 
